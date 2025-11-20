@@ -1,7 +1,7 @@
 package gosnowflake
 
 import (
-	"testing"
+	"testing"//
 )
 
 func TestShowServerVersion(t *testing.T) {
